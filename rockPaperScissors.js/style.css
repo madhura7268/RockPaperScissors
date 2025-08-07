@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+ 
+body {
+    background-image: url(imagesForGame2/bgImage.webp);
+    background-size: cover;
+}
+
+h1 {
+    background-color: hwb(309 6% 62%);
+    color: antiquewhite;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    opacity: 0.7;
+    cursor: pointer;
+    background-color: antiquewhite;
+}
+
+img {
+    height: 230px;
+    width: 230px;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+ 
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.6rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 3.8rem;
+}
+
+.msg-container {
+    margin-top: 5rem;
+}
+
+#msg {
+    background-color: hwb(309 6% 62%);
+    color: antiquewhite;
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
